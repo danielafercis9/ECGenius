@@ -2,8 +2,6 @@
 
 **[Try it here](https://danielafercis9.github.io/ECGenius)**: no installation or account needed.
 
-Designed and developed by Daniela Fernández as a course project at Yachay Tech University, Ecuador.
-
 ECGenius is a responsive, Duolingo-inspired ECG learning application for students. It includes a 27-rhythm course path, reusable five-step lessons, a reference browser, an interpretable rule-based pattern matcher, an ECG fundamentals guide, and a randomized three-ward hospital Challenge.
 
 ## Source of truth
